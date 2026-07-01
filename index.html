@@ -1,0 +1,2057 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agropet 360 Farms | Poultry, Pets & Cattle — Premium Farm in Nigeria</title>
+  <meta name="description"
+    content="Agropet 360 Farms offers premium poultry (chickens, ducks, eggs, chicks), pet animals (cats, dogs, parrots, guinea pigs, monkeys, rabbits), and cattle (cows, goats). Quality you can trust.">
+  <meta property="og:title" content="Agropet 360 Farms">
+  <meta property="og:description" content="Premium poultry, pets & cattle — all under one roof.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* ==================== DESIGN TOKENS ==================== */
+    :root {
+      --green-deep: #0D2818;
+      --green-mid: #1A4D2E;
+      --green-bright: #2E7D52;
+      --green-light: #4CAF7D;
+      --amber: #F4A435;
+      --amber-deep: #D4850A;
+      --cream: #F9F4E8;
+      --cream-mid: #EDE6D0;
+      --earth: #6B4F2A;
+      --earth-light: #A37842;
+      --white: #FFFFFF;
+      --text-dark: #0D1F10;
+      --text-mid: #2D4A35;
+      --text-muted: #5A7A62;
+
+      --font-head: 'Outfit', sans-serif;
+      --font-body: 'Space Grotesk', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+
+      --radius-sm: 6px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+
+      --shadow-sm: 0 2px 8px rgba(13, 40, 24, 0.10);
+      --shadow-md: 0 8px 32px rgba(13, 40, 24, 0.14);
+      --shadow-lg: 0 20px 60px rgba(13, 40, 24, 0.20);
+    }
+
+    /* ==================== RESET ==================== */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text-dark);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .001ms !important;
+        transition-duration: .001ms !important;
+      }
+    }
+
+    /* ==================== UTILITIES ==================== */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--amber);
+      background: rgba(244, 164, 53, 0.12);
+      border: 1px solid rgba(244, 164, 53, 0.3);
+      padding: 0.28rem 0.75rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .tag .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--amber);
+      display: inline-block;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.4);
+        opacity: 0.6;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.15);
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover::after {
+      opacity: 1;
+    }
+
+    .btn-primary {
+      background: var(--green-bright);
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(46, 125, 82, 0.4);
+    }
+
+    .btn-primary:hover {
+      background: var(--green-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(46, 125, 82, 0.5);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--green-bright);
+      border-color: var(--green-bright);
+    }
+
+    .btn-outline:hover {
+      background: var(--green-bright);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-amber {
+      background: var(--amber);
+      color: var(--green-deep);
+      box-shadow: 0 4px 20px rgba(244, 164, 53, 0.35);
+    }
+
+    .btn-amber:hover {
+      background: var(--amber-deep);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost-white {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-ghost-white:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    /* reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    .reveal-delay-5 {
+      transition-delay: 0.5s;
+    }
+
+    /* ==================== NAV ==================== */
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 5vw;
+      transition: all 0.4s ease;
+    }
+
+    #nav.scrolled {
+      background: rgba(13, 40, 24, 0.92);
+      backdrop-filter: blur(16px);
+      padding: 0.85rem 5vw;
+      box-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .nav-brand .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--green-bright), var(--green-light));
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(46, 125, 82, 0.4);
+      flex-shrink: 0;
+    }
+
+    .nav-brand .logo-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .nav-brand .brand-text {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--white);
+      line-height: 1.1;
+    }
+
+    .nav-brand .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-light);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .nav-links a {
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.82);
+      padding: 0.45rem 0.85rem;
+      border-radius: var(--radius-pill);
+      transition: all 0.22s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-links .nav-cta {
+      margin-left: 0.6rem;
+      background: var(--amber);
+      color: var(--green-deep) !important;
+      font-weight: 700;
+      padding: 0.5rem 1.1rem;
+    }
+
+    .nav-links .nav-cta:hover {
+      background: var(--amber-deep);
+      color: var(--white) !important;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      color: var(--white);
+      padding: 0.4rem;
+    }
+
+    @media (max-width: 800px) {
+      .nav-links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: min(80vw, 300px);
+        background: var(--green-deep);
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 0.5rem;
+        padding: 3rem 2rem;
+        transform: translateX(110%);
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: -8px 0 32px rgba(0, 0, 0, 0.3);
+      }
+
+      .nav-links.open {
+        transform: translateX(0);
+      }
+
+      .nav-links a {
+        font-size: 1.05rem;
+        padding: 0.6rem 1rem;
+        width: 100%;
+      }
+
+      .nav-links .nav-cta {
+        margin-left: 0;
+      }
+
+      .nav-toggle {
+        display: block;
+        z-index: 210;
+      }
+    }
+
+    /* ==================== HERO ==================== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      background: linear-gradient(160deg, var(--green-deep) 0%, var(--green-mid) 50%, #0A3320 100%);
+    }
+
+    /* Animated mesh bg */
+    .hero-mesh {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-mesh::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 20%, rgba(76, 175, 125, 0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 20% 80%, rgba(244, 164, 53, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 80% 80%, rgba(46, 125, 82, 0.15) 0%, transparent 60%);
+    }
+
+    /* Floating hexagons */
+    .hex-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .hex {
+      position: absolute;
+      border-radius: 14px;
+      border: 1px solid rgba(76, 175, 125, 0.12);
+      background: rgba(76, 175, 125, 0.04);
+      transform: rotate(30deg);
+      animation: floatHex linear infinite;
+    }
+
+    .hex:nth-child(1) {
+      width: 90px;
+      height: 90px;
+      top: 8%;
+      left: 5%;
+      animation-duration: 18s;
+      animation-delay: 0s;
+    }
+
+    .hex:nth-child(2) {
+      width: 60px;
+      height: 60px;
+      top: 20%;
+      left: 88%;
+      animation-duration: 22s;
+      animation-delay: -6s;
+    }
+
+    .hex:nth-child(3) {
+      width: 130px;
+      height: 130px;
+      top: 55%;
+      left: 3%;
+      animation-duration: 26s;
+      animation-delay: -10s;
+    }
+
+    .hex:nth-child(4) {
+      width: 50px;
+      height: 50px;
+      top: 70%;
+      left: 75%;
+      animation-duration: 20s;
+      animation-delay: -4s;
+    }
+
+    .hex:nth-child(5) {
+      width: 80px;
+      height: 80px;
+      top: 85%;
+      left: 45%;
+      animation-duration: 24s;
+      animation-delay: -14s;
+    }
+
+    .hex:nth-child(6) {
+      width: 45px;
+      height: 45px;
+      top: 35%;
+      left: 55%;
+      animation-duration: 16s;
+      animation-delay: -8s;
+    }
+
+    @keyframes floatHex {
+      0% {
+        transform: rotate(30deg) translateY(0);
+      }
+
+      50% {
+        transform: rotate(30deg) translateY(-18px);
+      }
+
+      100% {
+        transform: rotate(30deg) translateY(0);
+      }
+    }
+
+    /* horizon grass wave */
+    .hero-horizon {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 5vw;
+      padding-top: 8rem;
+      max-width: 760px;
+    }
+
+    .hero-content .tag {
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-content h1 {
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: clamp(2.6rem, 7vw, 5.5rem);
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 .accent {
+      background: linear-gradient(90deg, var(--amber), var(--green-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-content .sub {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.72);
+      max-width: 44ch;
+      margin-bottom: 2.2rem;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* category pills */
+    .hero-cats {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      gap: 0.75rem;
+      padding: 2rem 5vw 5rem;
+      flex-wrap: wrap;
+    }
+
+    .cat-pill {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-pill);
+      padding: 0.5rem 1rem;
+      backdrop-filter: blur(10px);
+      color: var(--white);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+    }
+
+    .cat-pill:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-2px);
+    }
+
+    .cat-pill .emoji {
+      font-size: 1.1rem;
+    }
+
+    /* scroll cue */
+    .scroll-cue {
+      position: absolute;
+      bottom: 2rem;
+      right: 5vw;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: rgba(255, 255, 255, 0.45);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .scroll-cue .bar {
+      width: 1.5px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+
+    .scroll-cue .bar::after {
+      content: '';
+      position: absolute;
+      top: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--amber);
+      animation: dropbar 2s ease-in-out infinite;
+    }
+
+    @keyframes dropbar {
+      0% {
+        top: -100%;
+      }
+
+      60% {
+        top: 100%;
+      }
+
+      100% {
+        top: 100%;
+      }
+    }
+
+    /* ==================== SECTION SCAFFOLD ==================== */
+    section {
+      padding: 6rem 5vw;
+      position: relative;
+    }
+
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--green-bright);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-label::before {
+      content: '';
+      width: 22px;
+      height: 2px;
+      background: var(--green-bright);
+      border-radius: 2px;
+    }
+
+    .section-head {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text-dark);
+    }
+
+    .section-head p {
+      margin-top: 0.8rem;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 50ch;
+    }
+
+    /* wave divider */
+    .wave-divider {
+      line-height: 0;
+      overflow: hidden;
+    }
+
+    .wave-divider svg {
+      display: block;
+      width: 100%;
+    }
+
+    /* ==================== ABOUT ==================== */
+    #about {
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+      margin-bottom: 1.1rem;
+    }
+
+    .about-text .highlight-box {
+      background: linear-gradient(135deg, var(--green-mid), var(--green-bright));
+      border-radius: var(--radius-md);
+      padding: 1.6rem 1.8rem;
+      margin-top: 1.5rem;
+      color: var(--white);
+    }
+
+    .about-text .highlight-box p {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    .about-text .highlight-box strong {
+      color: var(--amber);
+    }
+
+    .about-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .about-badge {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(13, 40, 24, 0.06);
+      transition: all 0.3s ease;
+    }
+
+    .about-badge:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .about-badge .icon-big {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-badge h4 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .about-badge p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .about-badge.wide {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .about-badge.wide .icon-big {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    @media (max-width: 820px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .about-visual {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* ==================== PRODUCTS ==================== */
+    #products {
+      background: var(--green-deep);
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    #products .section-label {
+      color: var(--amber);
+    }
+
+    #products .section-label::before {
+      background: var(--amber);
+    }
+
+    #products .section-head h2 {
+      color: var(--white);
+    }
+
+    #products .section-head p {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Category tabs */
+    .cat-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .cat-tab {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.4rem;
+      border-radius: var(--radius-pill);
+      border: 2px solid rgba(255, 255, 255, 0.15);
+      background: transparent;
+      color: rgba(255, 255, 255, 0.6);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .cat-tab:hover,
+    .cat-tab.active {
+      background: var(--green-bright);
+      border-color: var(--green-bright);
+      color: var(--white);
+    }
+
+    .cat-tab.active {
+      box-shadow: 0 4px 16px rgba(46, 125, 82, 0.4);
+    }
+
+    /* Product panels */
+    .product-panel {
+      display: none;
+    }
+
+    .product-panel.active {
+      display: block;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .product-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: all 0.35s ease;
+      cursor: default;
+      backdrop-filter: blur(4px);
+    }
+
+    .product-card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(76, 175, 125, 0.4);
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .product-card .card-top {
+      height: 160px;
+      background: linear-gradient(135deg, rgba(46, 125, 82, 0.5), rgba(13, 40, 24, 0.8));
+      display: grid;
+      place-items: center;
+      font-size: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-card .card-top::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 40px;
+      background: linear-gradient(to bottom, transparent, rgba(13, 40, 24, 0.6));
+    }
+
+    .product-card .card-body {
+      padding: 1.4rem;
+    }
+
+    .product-card .card-tag {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--amber);
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card p {
+      font-size: 0.87rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.65;
+    }
+
+    .product-card .card-items {
+      margin-top: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .item-chip {
+      font-size: 0.72rem;
+      background: rgba(76, 175, 125, 0.15);
+      border: 1px solid rgba(76, 175, 125, 0.25);
+      color: var(--green-light);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-pill);
+    }
+
+    /* ==================== STATS ==================== */
+    #stats {
+      background: var(--cream-mid);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 2rem 1.5rem;
+      border: 1px solid rgba(13, 40, 24, 0.07);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--green-bright), var(--green-light));
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-card .stat-icon {
+      font-size: 1.8rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .stat-card .stat-num {
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--green-mid);
+      line-height: 1;
+      display: flex;
+      align-items: baseline;
+      gap: 0.15rem;
+    }
+
+    .stat-card .stat-num .unit {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--green-bright);
+    }
+
+    .stat-card .stat-label {
+      margin-top: 0.4rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ==================== WHY US ==================== */
+    #why {
+      background: var(--white);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .why-card {
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      background: var(--cream);
+      border: 1px solid rgba(13, 40, 24, 0.07);
+      transition: all 0.3s ease;
+    }
+
+    .why-card:hover {
+      background: var(--green-deep);
+      color: var(--white);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .why-card:hover .why-icon {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .why-card:hover h3 {
+      color: var(--white);
+    }
+
+    .why-card:hover p {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .why-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(46, 125, 82, 0.12);
+      border-radius: var(--radius-sm);
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.2rem;
+      transition: background 0.3s;
+    }
+
+    .why-card h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text-dark);
+      margin-bottom: 0.5rem;
+      transition: color 0.3s;
+    }
+
+    .why-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      transition: color 0.3s;
+    }
+
+    /* ==================== CONTACT ==================== */
+    #contact {
+      background: linear-gradient(135deg, var(--green-deep) 0%, var(--green-mid) 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #contact::before {
+      content: '';
+      position: absolute;
+      top: -60%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(76, 175, 125, 0.14) 0%, transparent 70%);
+    }
+
+    #contact .section-label {
+      color: var(--amber);
+    }
+
+    #contact .section-label::before {
+      background: var(--amber);
+    }
+
+    #contact .section-head h2 {
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-info .info-items {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-sm);
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .info-item dt {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--amber);
+      margin-bottom: 0.3rem;
+    }
+
+    .info-item dd {
+      font-size: 1.05rem;
+      font-family: var(--font-head);
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.4;
+    }
+
+    /* order chips */
+    .order-chips {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .order-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-pill);
+      padding: 0.35rem 0.85rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* form */
+    .contact-form {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 2.2rem;
+      backdrop-filter: blur(12px);
+    }
+
+    .contact-form h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--white);
+      margin-bottom: 1.4rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: rgba(255, 255, 255, 0.6);
+      margin-bottom: 0.4rem;
+      font-family: var(--font-mono);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-sm);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      padding: 0.75rem 1rem;
+      outline: none;
+      transition: border-color 0.25s ease, background 0.25s;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--green-light);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .form-group select option {
+      background: var(--green-deep);
+      color: var(--white);
+    }
+
+    @media (max-width: 820px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    /* ==================== FOOTER ==================== */
+    footer {
+      background: #060F09;
+      color: rgba(255, 255, 255, 0.5);
+      padding: 2.5rem 5vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-brand span {
+      color: var(--green-light);
+    }
+
+    .foot-links {
+      display: flex;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+    }
+
+    .foot-links a {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.45);
+      transition: color 0.2s;
+    }
+
+    .foot-links a:hover {
+      color: var(--green-light);
+    }
+
+    footer small {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.25);
+      width: 100%;
+      text-align: center;
+      padding-top: 0.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==================== NAV ==================== -->
+  <nav id="nav">
+    <a href="#top" class="nav-brand">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+          <polyline points="9 22 9 12 15 12 15 22" />
+        </svg>
+      </div>
+      <div>
+        <div class="brand-text">Agropet 360</div>
+        <span class="brand-sub">Farms &amp; Pets</span>
+      </div>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </svg>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#stats">Numbers</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="top">
+    <div id="hero"
+      style="position:relative; min-height:100vh; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; background:linear-gradient(160deg, #0D2818 0%, #1A4D2E 50%, #0A3320 100%);">
+      <div class="hero-mesh"></div>
+      <div class="hex-bg">
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+      </div>
+
+      <div class="hero-content reveal">
+        <div class="tag"><span class="dot"></span> Est. 2024 &middot; Nigeria</div>
+        <h1>Where <span class="accent">Nature</span> Meets<br>Modern Farming.</h1>
+        <p class="sub">Agropet 360 Farms is your one-stop destination for premium poultry, exotic pets, and quality
+          cattle — raised with care, passion, and expertise.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Explore Products</a>
+          <a href="#contact" class="btn btn-ghost-white">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-cats reveal reveal-delay-2">
+        <a href="#products" class="cat-pill"><span class="emoji">🐔</span> Poultry</a>
+        <a href="#products" class="cat-pill"><span class="emoji">🐾</span> Pets</a>
+        <a href="#products" class="cat-pill"><span class="emoji">🐄</span> Cattle</a>
+        <a href="#products" class="cat-pill"><span class="emoji">🥚</span> Fresh Eggs</a>
+        <a href="#products" class="cat-pill"><span class="emoji">🐣</span> Chick Rearing</a>
+      </div>
+
+      <svg class="hero-horizon" viewBox="0 0 1440 120" preserveAspectRatio="none"
+        style="position:absolute;bottom:0;left:0;right:0;z-index:1;">
+        <path d="M0,60 C240,30 480,90 720,55 C960,20 1200,75 1440,45 L1440,120 L0,120 Z" fill="#F9F4E8" />
+        <path d="M0,80 C200,55 440,100 700,72 C950,44 1180,88 1440,65 L1440,120 L0,120 Z" fill="rgba(46,125,82,0.25)" />
+      </svg>
+
+      <div class="scroll-cue">
+        <div class="bar"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div class="section-label">01 — Our Story</div>
+        <h2
+          style="font-family:var(--font-head);font-weight:800;font-size:clamp(1.8rem,3.5vw,2.6rem);letter-spacing:-0.02em;line-height:1.15;margin-bottom:1.2rem;">
+          More than a farm &mdash; a <em style="font-style:normal;color:var(--green-bright);">360° agro ecosystem.</em>
+        </h2>
+        <p>Agropet 360 Farms is a modern, integrated agricultural enterprise dedicated to excellence across three core
+          pillars: <strong>Poultry</strong>, <strong>Pets</strong>, and <strong>Cattle</strong>. We operate with a
+          commitment to humane rearing practices, premium nutrition, and daily care routines that guarantee the highest
+          quality animals and produce.</p>
+        <p>Whether you're looking for day-old chicks, a loyal family pet, or choice cattle for your homestead — we have
+          you covered with expertise you can trust and animals you'll love.</p>
+        <div class="highlight-box">
+          <p>&ldquo;At Agropet 360, every creature matters. We believe that <strong>healthy animals raise healthy
+              communities</strong>. Our 360° approach means we care for every stage — from birth to your hands.&rdquo;
+          </p>
+        </div>
+      </div>
+      <div class="about-visual reveal reveal-delay-2">
+        <div class="about-badge">
+          <div class="icon-big">🐔</div>
+          <h4>Poultry Wing</h4>
+          <p>Chickens, ducks, eggs &amp; chick rearing programs</p>
+        </div>
+        <div class="about-badge">
+          <div class="icon-big">🐾</div>
+          <h4>Pet Centre</h4>
+          <p>Cats, dogs, parrots &amp; more exotic companions</p>
+        </div>
+        <div class="about-badge">
+          <div class="icon-big">🐄</div>
+          <h4>Cattle Ranch</h4>
+          <p>Cows &amp; goats reared on open pasture</p>
+        </div>
+        <div class="about-badge">
+          <div class="icon-big">🌿</div>
+          <h4>360° Care</h4>
+          <p>Nutrition, vet support &amp; ethical husbandry</p>
+        </div>
+        <div class="about-badge wide">
+          <div class="icon-big">🏆</div>
+          <div>
+            <h4>Our Promise</h4>
+            <p>Every animal we raise or sell is healthy, well-nourished, and comes with full transparency on its care
+              history.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- wave divider -->
+  <div class="wave-divider" style="background:var(--cream);">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" height="60">
+      <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#0D2818" />
+    </svg>
+  </div>
+
+  <!-- ==================== PRODUCTS ==================== -->
+  <section id="products">
+    <div class="section-head reveal">
+      <div class="section-label" style="color:var(--amber);">02 — What We Offer</div>
+      <h2 style="color:var(--white);">Three categories. <span style="color:var(--green-light);">Endless quality.</span>
+      </h2>
+      <p style="color:rgba(255,255,255,0.55);">Browse our full range across poultry, pets, and cattle — each raised to
+        the highest standards.</p>
+    </div>
+
+    <div class="cat-tabs reveal reveal-delay-1">
+      <button class="cat-tab active" onclick="showPanel('poultry')" id="tab-poultry">🐔 Poultry</button>
+      <button class="cat-tab" onclick="showPanel('pets')" id="tab-pets">🐾 Pets</button>
+      <button class="cat-tab" onclick="showPanel('cattle')" id="tab-cattle">🐄 Cattle</button>
+    </div>
+
+    <!-- Poultry Panel -->
+    <div class="product-panel active" id="panel-poultry">
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="card-top">🐓</div>
+          <div class="card-body">
+            <div class="card-tag">⭐ Most Popular</div>
+            <h3>Chickens</h3>
+            <p>Healthy broilers and layers raised on balanced feed programs. Available live for purchase in any
+              quantity.</p>
+            <div class="card-items">
+              <span class="item-chip">Broilers</span>
+              <span class="item-chip">Layers</span>
+              <span class="item-chip">Live Purchase</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <div class="card-top">🦆</div>
+          <div class="card-body">
+            <div class="card-tag">Premium Bird</div>
+            <h3>Ducks</h3>
+            <p>Farm-raised ducks known for their rich flavour and dual purpose — meat &amp; eggs. Raised in clean, open
+              pens.</p>
+            <div class="card-items">
+              <span class="item-chip">Meat Ducks</span>
+              <span class="item-chip">Duck Eggs</span>
+              <span class="item-chip">Live Birds</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-2">
+          <div class="card-top">🥚</div>
+          <div class="card-body">
+            <div class="card-tag">Daily Supply</div>
+            <h3>Fresh Eggs</h3>
+            <p>Farm-fresh eggs collected daily from our layer flock. Available in crates for households, restaurants
+              &amp; bulk buyers.</p>
+            <div class="card-items">
+              <span class="item-chip">Bulk Crates</span>
+              <span class="item-chip">Daily Harvest</span>
+              <span class="item-chip">Retail &amp; Wholesale</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-3">
+          <div class="card-top">🐣</div>
+          <div class="card-body">
+            <div class="card-tag">For Farmers</div>
+            <h3>Chick Rearing</h3>
+            <p>Day-old chicks available for purchase, plus a full chick rearing service for farmers who want to
+              outsource early-stage growth.</p>
+            <div class="card-items">
+              <span class="item-chip">Day-Old Chicks</span>
+              <span class="item-chip">Rearing Service</span>
+              <span class="item-chip">Farmer Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pets Panel -->
+    <div class="product-panel" id="panel-pets">
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="card-top">🐱</div>
+          <div class="card-body">
+            <div class="card-tag">Companion Animal</div>
+            <h3>Cats</h3>
+            <p>Various breeds of healthy, well-socialized cats ready for loving homes. Vet-checked and vaccinated.</p>
+            <div class="card-items">
+              <span class="item-chip">Multiple Breeds</span>
+              <span class="item-chip">Vaccinated</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <div class="card-top">🐶</div>
+          <div class="card-body">
+            <div class="card-tag">Best Friend</div>
+            <h3>Dogs</h3>
+            <p>Loyal, trained, and healthy dogs from quality lineages. Ideal for families, security, and companionship.
+            </p>
+            <div class="card-items">
+              <span class="item-chip">Multiple Breeds</span>
+              <span class="item-chip">Trained</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-2">
+          <div class="card-top">🦜</div>
+          <div class="card-body">
+            <div class="card-tag">Exotic Bird</div>
+            <h3>Parrots</h3>
+            <p>Vibrant, intelligent parrots raised in enriched environments. Known for their social nature and stunning
+              plumage.</p>
+            <div class="card-items">
+              <span class="item-chip">Talking Parrots</span>
+              <span class="item-chip">Exotic Species</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-3">
+          <div class="card-top">🐹</div>
+          <div class="card-body">
+            <div class="card-tag">Small Pet</div>
+            <h3>Guinea Pigs</h3>
+            <p>Gentle and sociable guinea pigs — perfect starter pets for children and first-time pet owners.</p>
+            <div class="card-items">
+              <span class="item-chip">Family Friendly</span>
+              <span class="item-chip">Easy Care</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <div class="card-top">🐒</div>
+          <div class="card-body">
+            <div class="card-tag">Exotic Pet</div>
+            <h3>Monkeys</h3>
+            <p>Rare and fascinating primate companions, raised humanely with expert care and proper enrichment
+              environments.</p>
+            <div class="card-items">
+              <span class="item-chip">Exotic</span>
+              <span class="item-chip">Expert Care</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-2">
+          <div class="card-top">🐰</div>
+          <div class="card-body">
+            <div class="card-tag">Fluffy Friend</div>
+            <h3>Rabbits</h3>
+            <p>Adorable, fluffy rabbits in multiple breeds — popular as pets and for small-scale rabbit farming
+              operations.</p>
+            <div class="card-items">
+              <span class="item-chip">Multiple Breeds</span>
+              <span class="item-chip">Farm &amp; Pet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cattle Panel -->
+    <div class="product-panel" id="panel-cattle">
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="card-top">🐄</div>
+          <div class="card-body">
+            <div class="card-tag">Premium Livestock</div>
+            <h3>Cows</h3>
+            <p>Well-tended cattle raised on clean pasture with quality feed. Available for dairy, beef, or festival
+              purchase.</p>
+            <div class="card-items">
+              <span class="item-chip">Dairy Cows</span>
+              <span class="item-chip">Beef Cattle</span>
+              <span class="item-chip">Festival Sale</span>
+              <span class="item-chip">Private Buyers</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <div class="card-top">🐐</div>
+          <div class="card-body">
+            <div class="card-tag">Small Ruminant</div>
+            <h3>Goats</h3>
+            <p>Healthy goats suited for meat, milk, and ceremonial purposes. Hardy breeds that thrive in the Nigerian
+              climate.</p>
+            <div class="card-items">
+              <span class="item-chip">Meat Goats</span>
+              <span class="item-chip">Dairy Goats</span>
+              <span class="item-chip">Eid &amp; Festivals</span>
+              <span class="item-chip">Homestead</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- wave divider -->
+  <div class="wave-divider" style="background:var(--cream-mid);">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" height="60">
+      <path d="M0,30 C480,0 960,60 1440,20 L1440,0 L0,0 Z" fill="#0D2818" />
+    </svg>
+  </div>
+
+  <!-- ==================== STATS ==================== -->
+  <section id="stats">
+    <div class="section-head reveal">
+      <div class="section-label">03 — By The Numbers</div>
+      <h2>The scale of Agropet 360.</h2>
+      <p>What we deliver every day — in numbers that speak for themselves.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-icon">🐔</div>
+        <div class="stat-num"><span class="counter" data-target="3">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Poultry species — chickens, ducks &amp; rearing</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-1">
+        <div class="stat-icon">🥚</div>
+        <div class="stat-num"><span class="counter" data-target="7">0</span><span class="unit"> days</span></div>
+        <div class="stat-label">Fresh eggs available every day of the week</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-2">
+        <div class="stat-icon">🐾</div>
+        <div class="stat-num"><span class="counter" data-target="6">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Pet species — cats, dogs, parrots &amp; more</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-3">
+        <div class="stat-icon">🐄</div>
+        <div class="stat-num"><span class="counter" data-target="2">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Cattle types — premium cows &amp; goats</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-4">
+        <div class="stat-icon">🌿</div>
+        <div class="stat-num"><span class="counter" data-target="360">0</span><span class="unit">°</span></div>
+        <div class="stat-label">Full-circle care from birth to sale</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY US ==================== -->
+  <section id="why">
+    <div class="section-head reveal">
+      <div class="section-label">04 — Why Choose Us</div>
+      <h2>The Agropet 360 difference.</h2>
+      <p>We combine traditional farming wisdom with modern practices to deliver unmatched quality.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🩺</div>
+        <h3>Vet-Supervised Health</h3>
+        <p>All our animals are regularly checked by qualified veterinarians. You receive only healthy, strong stock.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon">🌱</div>
+        <h3>Natural Nutrition</h3>
+        <p>We use quality, balanced feeds and natural foraging where possible — no shortcuts on animal welfare.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon">🤝</div>
+        <h3>Honest Pricing</h3>
+        <p>Direct from farm to you — no middlemen, no inflated costs. Fair prices for premium animals and produce.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon">📦</div>
+        <h3>Bulk &amp; Retail Orders</h3>
+        <p>Whether you need one pet or a full commercial batch — we accommodate all order sizes with equal care.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon">🚚</div>
+        <h3>Reliable Delivery</h3>
+        <p>Timely, safe transport for your animals and produce — handled by our experienced logistics team.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-5">
+        <div class="why-icon">💬</div>
+        <h3>Expert Support</h3>
+        <p>Our team is always available to guide you — from choosing the right animal to after-sale care tips.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact">
+    <div class="section-head reveal">
+      <div class="section-label">05 — Contact Us</div>
+      <h2 style="color:var(--white);">Ready to order or visit?<br><span style="color:var(--green-light);">Let's
+          talk.</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <dl>
+              <dt>Location</dt>
+              <dd>Agropet 360 Farms,<br> No 1a Ira road, Kwankwashe,<br>Suleja 910103, Niger<br>Nigeria</dd>
+            </dl>
+          </div>
+          <div class="info-item" style="flex-direction:column;gap:0.7rem;">
+            <div style="display:flex;align-items:center;gap:0.8rem;flex-wrap:wrap;">
+              <div class="info-icon">🕐</div>
+              <dl style="flex:1;min-width:0;">
+                <dt>Farm Hours</dt>
+                <dd id="live-clock"
+                  style="font-size:1.25rem;letter-spacing:0.04em;font-family:var(--font-head);font-weight:700;">--:-- --
+                </dd>
+              </dl>
+              <span id="open-badge"
+                style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.3rem 0.85rem;border-radius:999px;font-family:var(--font-mono);font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;background:rgba(76,175,125,0.18);border:1px solid rgba(76,175,125,0.4);color:#4CAF7D;white-space:nowrap;transition:all 0.4s;">
+                <span id="open-dot"
+                  style="width:7px;height:7px;border-radius:50%;background:#4CAF7D;animation:pulse 2s infinite;display:inline-block;"></span>
+                <span id="open-text">Open</span>
+              </span>
+            </div>
+            <div id="hours-table"
+              style="width:100%;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);margin-top:0.3rem;">
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <dl>
+              <dt>Phone / WhatsApp</dt>
+              <dd>07068252325 <br> 07051983922</dd>
+            </dl>
+          </div>
+        </div>
+        <div style="margin-top:2rem;">
+          <p
+            style="font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--amber);margin-bottom:0.7rem;">
+            We sell &amp; supply:</p>
+          <div class="order-chips">
+            <span class="order-chip">🐔 Chickens</span>
+            <span class="order-chip">🦆 Ducks</span>
+            <span class="order-chip">🥚 Eggs</span>
+            <span class="order-chip">🐣 Chicks</span>
+            <span class="order-chip">🐱 Cats</span>
+            <span class="order-chip">🐶 Dogs</span>
+            <span class="order-chip">🦜 Parrots</span>
+            <span class="order-chip">🐹 Guinea Pigs</span>
+            <span class="order-chip">🐒 Monkeys</span>
+            <span class="order-chip">🐰 Rabbits</span>
+            <span class="order-chip">🐄 Cows</span>
+            <span class="order-chip">🐐 Goats</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-delay-2">
+        <h3>Send an Enquiry</h3>
+        <form onsubmit="event.preventDefault(); handleSubmit(this);">
+          <div class="form-group">
+            <label for="cf-name">Your Name</label>
+            <input type="text" id="cf-name" placeholder="e.g. Emeka Obi" required>
+          </div>
+          <div class="form-group">
+            <label for="cf-phone">Phone / WhatsApp</label>
+            <input type="tel" id="cf-phone" placeholder="+234 ...">
+          </div>
+          <div class="form-group">
+            <label for="cf-category">Product Category</label>
+            <select id="cf-category">
+              <option value="">Select a category...</option>
+              <option value="poultry">🐔 Poultry (Chickens, Ducks, Eggs, Chicks)</option>
+              <option value="pets">🐾 Pets (Cats, Dogs, Parrots, Guinea Pigs, Monkeys, Rabbits)</option>
+              <option value="cattle">🐄 Cattle (Cows, Goats)</option>
+              <option value="multiple">Multiple Categories</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Your Order / Message</label>
+            <textarea id="cf-message" rows="4"
+              placeholder="Tell us what you need — quantity, type, delivery requirements, or any questions..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-amber" id="submitBtn" style="width:100%;justify-content:center;">
+            Send Enquiry &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="footer-brand">
+      Agropet <span>360</span> Farms
+    </div>
+    <div class="foot-links">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#stats">Numbers</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#top">Back to Top &uarr;</a>
+    </div>
+    <small>&copy; 2024 Agropet 360 Farms &middot; Poultry &middot; Pets &middot; Cattle &middot; All Rights
+      Reserved</small>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // NAV scroll
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open);
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', false);
+    }));
+
+    // Scroll reveal
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = document.querySelectorAll('.reveal');
+    if (reducedMotion) {
+      revealEls.forEach(el => el.classList.add('in-view'));
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(el => io.observe(el));
+    }
+
+    // Animated counters
+    const counters = document.querySelectorAll('.counter');
+    const counterIO = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.target, 10);
+          if (reducedMotion) { el.textContent = target; return; }
+          let start = 0;
+          const duration = 1400;
+          const startTime = performance.now();
+          function tick(now) {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.round(eased * target);
+            if (progress < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          counterIO.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => counterIO.observe(el));
+
+    // Product panel tabs
+    function showPanel(id) {
+      document.querySelectorAll('.product-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.cat-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('panel-' + id).classList.add('active');
+      document.getElementById('tab-' + id).classList.add('active');
+      // Trigger reveal for newly shown cards
+      const newCards = document.querySelectorAll('#panel-' + id + ' .reveal:not(.in-view)');
+      newCards.forEach((el, i) => {
+        setTimeout(() => el.classList.add('in-view'), i * 80);
+      });
+    }
+
+    // Form submit
+    function handleSubmit(form) {
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = '✓ Enquiry Sent!';
+      btn.style.background = 'var(--green-bright)';
+      btn.style.color = 'white';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = 'Send Enquiry &rarr;';
+        btn.style.background = '';
+        btn.style.color = '';
+        btn.disabled = false;
+        form.reset();
+      }, 3500);
+    }
+
+    // ==================== LIVE HOURS WIDGET ====================
+    // Day schedule: [openH, openM, closeH, closeM]  (24-hour)
+    // Days: 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+    const SCHEDULE = {
+      0: { label: 'Sunday', open: [11, 30], close: [18, 0] },
+      1: { label: 'Monday', open: [10, 0], close: [19, 0] },
+      2: { label: 'Tuesday', open: [10, 0], close: [19, 30] },
+      3: { label: 'Wednesday', open: [10, 0], close: [19, 30] },
+      4: { label: 'Thursday', open: [10, 0], close: [19, 30] },
+      5: { label: 'Friday', open: [10, 0], close: [20, 0] },
+      6: { label: 'Saturday', open: [11, 30], close: [20, 30] },
+    };
+
+    function fmt12(h, m) {
+      const ampm = h < 12 ? 'AM' : 'PM';
+      const hh = h % 12 || 12;
+      return hh + ':' + String(m).padStart(2, '0') + '\u202f' + ampm;
+    }
+
+    function buildHoursTable() {
+      const tbl = document.getElementById('hours-table');
+      if (!tbl) return;
+      const order = [1, 2, 3, 4, 5, 6, 0]; // Mon-Sun
+      let html = '<table style="width:100%;border-collapse:collapse;font-size:0.83rem;">';
+      for (const d of order) {
+        const s = SCHEDULE[d];
+        const openStr = fmt12(s.open[0], s.open[1]);
+        const closeStr = fmt12(s.close[0], s.close[1]);
+        html += '<tr id="day-row-' + d + '" style="transition:background 0.4s;">'
+          + '<td style="padding:0.42rem 0.85rem;font-weight:600;color:rgba(255,255,255,0.9);width:38%;" id="day-label-' + d + '">' + s.label + '</td>'
+          + '<td style="padding:0.42rem 0.85rem;color:rgba(255,255,255,0.6);text-align:right;">' + openStr + ' \u2013 ' + closeStr + '</td>'
+          + '<td style="padding:0.42rem 0.5rem;text-align:center;width:22px;" id="day-dot-' + d + '"></td>'
+          + '</tr>';
+      }
+      html += '</table>';
+      tbl.innerHTML = html;
+    }
+
+    function updateHoursWidget() {
+      const now = new Date();
+      const day = now.getDay();
+      const h = now.getHours();
+      const m = now.getMinutes();
+      const sec = now.getSeconds();
+
+      // Live clock
+      const clockEl = document.getElementById('live-clock');
+      if (clockEl) {
+        const hh = h % 12 || 12;
+        const ampm = h < 12 ? 'AM' : 'PM';
+        clockEl.textContent = hh + ':' + String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0') + '\u202f' + ampm;
+      }
+
+      const sched = SCHEDULE[day];
+      const nowMin = h * 60 + m;
+      const openMin = sched.open[0] * 60 + sched.open[1];
+      const closeMin = sched.close[0] * 60 + sched.close[1];
+      const isOpen = nowMin >= openMin && nowMin < closeMin;
+      const closingSoon = isOpen && (closeMin - nowMin) <= 30;
+
+      const badge = document.getElementById('open-badge');
+      const dotEl = document.getElementById('open-dot');
+      const openTxt = document.getElementById('open-text');
+
+      if (badge && dotEl && openTxt) {
+        if (isOpen && !closingSoon) {
+          badge.style.background = 'rgba(76,175,125,0.18)';
+          badge.style.borderColor = 'rgba(76,175,125,0.4)';
+          badge.style.color = '#4CAF7D';
+          dotEl.style.background = '#4CAF7D';
+          openTxt.textContent = 'Open Now';
+        } else if (closingSoon) {
+          badge.style.background = 'rgba(244,164,53,0.18)';
+          badge.style.borderColor = 'rgba(244,164,53,0.4)';
+          badge.style.color = '#F4A435';
+          dotEl.style.background = '#F4A435';
+          openTxt.textContent = 'Closes in ' + (closeMin - nowMin) + 'm';
+        } else {
+          badge.style.background = 'rgba(220,80,80,0.14)';
+          badge.style.borderColor = 'rgba(220,80,80,0.3)';
+          badge.style.color = '#f47a7a';
+          dotEl.style.background = '#f47a7a';
+          // Find next open time
+          if (nowMin < openMin) {
+            openTxt.textContent = 'Opens ' + fmt12(sched.open[0], sched.open[1]);
+          } else {
+            const nextDay = (day + 1) % 7;
+            openTxt.textContent = 'Opens ' + SCHEDULE[nextDay].label.slice(0, 3);
+          }
+        }
+      }
+
+      // Highlight today in table
+      for (let d = 0; d < 7; d++) {
+        const row = document.getElementById('day-row-' + d);
+        const labelTd = document.getElementById('day-label-' + d);
+        const dotTd = document.getElementById('day-dot-' + d);
+        if (!row) continue;
+        if (d === day) {
+          row.style.background = isOpen ? 'rgba(76,175,125,0.17)' : 'rgba(220,80,80,0.10)';
+          if (labelTd) {
+            labelTd.style.color = isOpen ? '#4CAF7D' : '#f47a7a';
+            labelTd.style.fontWeight = '800';
+          }
+          if (dotTd) {
+            const c = isOpen ? '#4CAF7D' : '#f47a7a';
+            dotTd.innerHTML = '<span style="width:7px;height:7px;border-radius:50%;background:' + c + ';display:inline-block;' + (isOpen ? 'animation:pulse 2s infinite;' : '') + '"></span>';
+          }
+        } else {
+          row.style.background = 'transparent';
+          if (labelTd) { labelTd.style.color = 'rgba(255,255,255,0.9)'; labelTd.style.fontWeight = '600'; }
+          if (dotTd) dotTd.innerHTML = '';
+        }
+      }
+    }
+
+    buildHoursTable();
+    updateHoursWidget();
+    setInterval(updateHoursWidget, 1000);
+    // ==================== END LIVE HOURS ====================
+  </script>
+
+</body>
+
+</html>
